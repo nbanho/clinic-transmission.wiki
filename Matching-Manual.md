@@ -8,6 +8,13 @@ Plausible matches were linked algorithmically before the manual matching. These 
 * **Movements**: IDs with a time difference of max 10sec, a distance of max 3m, and a height difference of max 20cm.
 * **Sitting**: IDs in the seating area with a time difference of max 30sec, a distance of max 0.5m, and a height difference of max 50cm.
 
+==> Accordingly, in the manual matching you have more lengthy time differences and distances to consider.
+
+# Preliminary notes
+
+* The marked areas of the building are not exact. For example, you may have people sitting down slightly next to it. 
+* Due to the filtering of short IDs, IDs may end before the exit. If the ID moved straight towards the exit but ends 1-2m before it, it probably still exited.
+
 # Rules for manual matching
 
 Check for possible IDs in the following order: (1) Short move, (2) Long move, (3) Short sit, (4) Long sit. Then check the following:
@@ -29,3 +36,7 @@ Check for possible IDs in the following order: (1) Short move, (2) Long move, (3
 
 _==> Labels 1 to 3 are removed from the list of possible links for subsequent IDs and from the selection of IDs. Labels 4 to 6 remain in the list of possible links but are also removed from the selection of IDs._
 
+# Additional remarks
+
+* **TB room**: In the TB room, there may sometimes be only 1 person, then matching is easy and you can link IDs without looking too much into time, distance, and height difference. If there are possibly two people (the doctor and the patient), then you may use the height differences as a way to distinguish the two. 
+* **Good tracks**: A good track starts at the entrance and ends at the exit. It spends multiple minutes in the clinic and, importantly, spend some time at the reception. 
