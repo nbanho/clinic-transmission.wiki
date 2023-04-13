@@ -14,6 +14,7 @@ Plausible matches were linked algorithmically before the manual matching. These 
 
 * The marked areas of the building are not exact. For example, you may have people sitting down slightly next to it. 
 * Due to the filtering of short IDs, IDs may end before the exit. If the ID moved straight towards the exit but ends 1-2m before it, it probably still exited.
+* There will still be easy matches. The algorithm did not link IDs when there was more than one possible link. Manually it is easier to figure out which link is the correct one because you can visually consider the full track, in particular the moving direction.
 
 # Rules for manual matching
 
@@ -40,3 +41,4 @@ _==> Labels 1 to 3 are removed from the list of possible links for subsequent ID
 
 * **TB room**: In the TB room, there may sometimes be only 1 person, then matching is easy and you can link IDs without looking too much into time, distance, and height difference. If there are possibly two people (the doctor and the patient), then you may use the height differences as a way to distinguish the two. 
 * **Good tracks**: A good track starts at the entrance and ends at the exit. It spends multiple minutes in the clinic and, importantly, spend some time at the reception. 
+* **Negative time difference**: It seems that negative time differences, i.e. the following linked ID starting 1-2secs before the previous one ended, are possible (probably due to an error in the sensor). However, although the possible links are ordered by time, if there is a possible link with a small positive time difference, then this link is probably more plausible. That is, negative time differences are only likely if the link is really close (usually <1m away) and has a similar moving direction. 
