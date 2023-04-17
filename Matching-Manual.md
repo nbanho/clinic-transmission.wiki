@@ -15,6 +15,7 @@ Plausible matches were linked algorithmically before the manual matching. These 
 * The marked areas of the building are not exact. For example, you may have people sitting down slightly next to it. 
 * Due to the filtering of short IDs, IDs may end before the exit. If the ID moved straight towards the exit but ends 1-2m before it, it probably still exited.
 * There will still be easy matches. The algorithm did not link IDs when there was more than one possible link. Manually it is easier to figure out which link is the correct one because you can visually consider the full track, in particular the moving direction.
+* Possible links often have a close ID to link to, i.e. ID 64 is more plausibly linked to ID 65 than 54 is to 65. 
 
 # Rules for manual matching
 
