@@ -6,7 +6,7 @@ IDs with a duration of 10sec or less and a distance from start to end of 2m or l
 
 Plausible matches were linked algorithmically before the manual matching. These include:
 * **Movements**: IDs with a time difference of max 10sec, a distance of max 3m, and a height difference of max 20cm.
-* **Sitting**: IDs in the seating area with a time difference of max 30sec, a distance of max 0.5m, and a height difference of max 50cm.
+* **Sitting**: IDs in the seating area with a time difference of max 30sec, a distance of max 0.5m, and a height difference of max 80cm (larger height difference in case the person is standing up or sitting down).
 
 ==> Accordingly, in the manual matching you have more lengthy time differences and distances to consider.
 
